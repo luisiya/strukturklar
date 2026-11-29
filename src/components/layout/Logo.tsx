@@ -1,6 +1,6 @@
 import type { PageKey } from '../../lib/paths'
 
-export const NAV_ITEMS: PageKey[] = ['home', 'about', 'models', 'projects', 'workshop', 'development', 'contact']
+export const NAV_ITEMS: PageKey[] = ['home', 'about', 'models', 'projects', 'workshop', 'academy', 'development', 'contact']
 
 export const Logo = () => (
   <span className="flex items-center gap-2.5 text-[1.05rem] font-semibold tracking-tight text-ink">

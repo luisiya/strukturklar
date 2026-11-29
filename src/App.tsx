@@ -11,6 +11,7 @@ import ProjectDetail from './pages/ProjectDetail'
 import Workshop from './pages/Workshop'
 import ArticleDetail from './pages/ArticleDetail'
 import Development from './pages/Development'
+import Academy from './pages/Academy'
 import Contact from './pages/Contact'
 import Scope from './pages/Scope'
 import Impressum from './components/pages/Impressum'
@@ -33,6 +34,7 @@ const App = () => (
       <Route path={`${PAGES.projects}/:slug`} element={<ProjectDetail />} />
       <Route path={PAGES.workshop} element={<Workshop />} />
       <Route path={`${PAGES.workshop}/:slug`} element={<ArticleDetail />} />
+      <Route path={PAGES.academy} element={<Academy />} />
       <Route path={PAGES.development} element={<Development />} />
       <Route path={PAGES.contact} element={<Contact />} />
       <Route path={PAGES.scope} element={<Scope />} />

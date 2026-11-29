@@ -29,7 +29,7 @@ const MobileMenu = ({ open, onClose }: Props) => {
   if (!open) return null
 
   return (
-    <div id="mobile-menu" role="dialog" aria-modal="true" aria-label={t('nav.main')} className="fixed inset-0 z-50 lg:hidden">
+    <div id="mobile-menu" role="dialog" aria-modal="true" aria-label={t('nav.main')} className="fixed inset-0 z-50 xl:hidden">
       <div className="absolute inset-0 bg-ink/30" onClick={onClose} />
       <div className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-paper shadow-xl">
         <div className="flex h-16 items-center justify-between border-b border-line px-5">

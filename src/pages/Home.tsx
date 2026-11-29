@@ -5,7 +5,7 @@ import { site } from '../config/site'
 import Hero from '../components/home/Hero'
 import { Method, When } from '../components/home/Thinking'
 import Services from '../components/home/Fields'
-import { Audience, Check, DecisionSupport, ProjectSupport } from '../components/home/Offer'
+import { AcademyTeaser, Audience, Boundaries, Check, DecisionSupport, ProjectSupport } from '../components/home/Offer'
 import { AboutTeaser, ContactCta, ModelsTeaser, ProjectsTeaser } from '../components/home/Teasers'
 
 const Home = () => {
@@ -25,6 +25,7 @@ const Home = () => {
         ]}
       />
       <Hero />
+      <Boundaries />
       <When />
       <Services />
       <Method />
@@ -33,6 +34,7 @@ const Home = () => {
       <ModelsTeaser />
       <ProjectsTeaser />
       <Audience />
+      <AcademyTeaser />
       <AboutTeaser />
       <Check />
       <ContactCta />

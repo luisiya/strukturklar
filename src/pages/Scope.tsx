@@ -50,6 +50,7 @@ const Scope = () => {
                 </li>
               ))}
             </ul>
+            <p className="body mt-6 border-l-2 border-petrol pl-4">{t('scope.specialists')}</p>
           </div>
         </div>
         <div className="mt-14 max-w-prose space-y-4 border-t border-line pt-10">

@@ -28,14 +28,14 @@ const Navigation = () => {
             <Logo />
           </Link>
 
-          <nav aria-label={t('nav.main')} className="hidden lg:block">
+          <nav aria-label={t('nav.main')} className="hidden xl:block">
             <ul className="flex items-center gap-1">
               {NAV_ITEMS.slice(1).map((page) => (
                 <li key={page}>
                   <NavLink
                     to={localePath(lang, page)}
                     className={({ isActive }) =>
-                      `rounded-md px-3 py-2 text-[0.92rem] transition-colors ${
+                      `whitespace-nowrap rounded-md px-3 py-2 text-[0.92rem] transition-colors ${
                         isActive ? 'font-medium text-ink' : 'text-ink-soft hover:text-ink'
                       }`
                     }
@@ -55,7 +55,7 @@ const Navigation = () => {
               aria-label={t('nav.openMenu')}
               aria-expanded={open}
               aria-controls="mobile-menu"
-              className="-mr-2 flex h-11 w-11 items-center justify-center rounded-md text-ink lg:hidden"
+              className="-mr-2 flex h-11 w-11 items-center justify-center rounded-md text-ink xl:hidden"
             >
               <HiMenuAlt3 className="h-6 w-6" />
             </button>

@@ -53,8 +53,11 @@ const Datenschutz = () => {
             <p>
               Die Nutzung dieser Website ist ohne Angabe personenbezogener Daten möglich. Personenbezogene Daten werden
               nur verarbeitet, soweit dies für die Bereitstellung der Website oder die Bearbeitung einer Anfrage
-              erforderlich ist. Es werden keine Cookies, keine Analyse- oder Tracking-Dienste und keine extern
-              geladenen Schriftarten eingesetzt.
+              erforderlich ist. Es werden keine Cookies, keine Tracking-Dienste und keine extern geladenen
+              Schriftarten eingesetzt.{' '}
+              {site.analytics
+                ? 'Zur anonymen Reichweitenmessung wird Cloudflare Web Analytics ohne Cookies eingesetzt (siehe Ziffer 10).'
+                : 'Es werden keine Analysedienste eingesetzt.'}
             </p>
           </Part>
 
@@ -153,6 +156,37 @@ const Datenschutz = () => {
           <Part title="9. Verschlüsselung">
             <p>Die Verbindung zu dieser Website ist per TLS verschlüsselt.</p>
           </Part>
+
+          {site.analytics && (
+            <Part title="10. Reichweitenmessung mit Cloudflare Web Analytics">
+              <p>
+                Diese Website nutzt Cloudflare Web Analytics, einen Dienst der Cloudflare, Inc., 101 Townsend St., San
+                Francisco, CA 94107, USA. Der Dienst erstellt Statistiken darüber, wie viele Besucherinnen und Besucher
+                die Website aufrufen, welche Seiten angesehen werden und über welche Wege sie die Website erreichen.
+              </p>
+              <p>
+                Dazu lädt Ihr Browser ein kleines Skript von Cloudflare, das beim Aufruf einer Seite insbesondere
+                folgende Angaben übermittelt: aufgerufene Seite, verweisende Website (Referrer), Browsertyp,
+                Betriebssystem, Gerätetyp, Ladezeiten der Seite sowie das aus der IP-Adresse abgeleitete Land. Ihre
+                IP-Adresse wird dabei technisch bedingt übertragen. Es werden keine Cookies gesetzt, keine
+                Informationen in Ihrem Endgerät gespeichert und keine Nutzerprofile über mehrere Websites hinweg
+                erstellt. Die Auswertung erfolgt in zusammengefasster Form; eine Identifizierung einzelner Personen
+                findet nicht statt.
+              </p>
+              <p>
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt darin, die Nutzung der
+                Website statistisch auszuwerten und das Angebot zu verbessern. Mit Cloudflare besteht ein Vertrag über
+                die Auftragsverarbeitung (Art. 28 DSGVO). Eine Übermittlung in die USA erfolgt auf Grundlage des
+                Angemessenheitsbeschlusses der EU-Kommission zum EU-U.S. Data Privacy Framework, dem Cloudflare, Inc.
+                angeschlossen ist.
+              </p>
+              <p>
+                Sie können der Verarbeitung jederzeit widersprechen (Art. 21 DSGVO), zum Beispiel durch eine formlose
+                Nachricht an die oben genannte E-Mail-Adresse. Technisch können Sie die Messung verhindern, indem Sie
+                das Laden von Skripten von static.cloudflareinsights.com in Ihrem Browser blockieren.
+              </p>
+            </Part>
+          )}
 
           <p className="text-sm text-ink-muted">Stand: November 2026</p>
         </div>

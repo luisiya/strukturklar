@@ -57,7 +57,7 @@ const Impressum = () => {
               Es wird keine Rechtsberatung und keine Hilfeleistung in Steuersachen erbracht, soweit diese gesetzlich
               befugten Personen vorbehalten ist. Einzelheiten:{' '}
               <PageLink page="scope" className="link">
-                {t('scope.heading')}
+                {t('nav.scope')}
               </PageLink>
               .
             </p>

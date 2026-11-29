@@ -71,6 +71,13 @@ const About = () => {
           {t('about.backgroundHeading')}
         </h2>
         <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <div className="card bg-paper p-6 sm:p-7">
+            <h3 className="h3">{t('about.education.heading')}</h3>
+            <p className="mt-3 font-medium leading-snug text-ink">{t('about.education.degree')}</p>
+            <p className="body mt-2">{t('about.education.school')}</p>
+            <p className="body">{t('about.education.year')}</p>
+            <p className="mt-3 text-sm leading-relaxed text-ink-muted">{t('about.education.zab')}</p>
+          </div>
           {tm<{ title: string; text: string }[]>('about.background').map((item) => (
             <div key={item.title} className="card bg-paper p-6 sm:p-7">
               <h3 className="h3">{item.title}</h3>

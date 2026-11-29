@@ -1,5 +1,4 @@
 import { useT } from '../../i18n'
-import PageLink from '../ui/PageLink'
 
 // Abstract structure: elements, their connections and one highlighted path.
 const StructureGraphic = () => {
@@ -58,9 +57,6 @@ const Hero = () => {
           </div>
           <p className="mt-6 max-w-2xl border-l-2 border-petrol pl-4 text-ink">{t('home.hero.focus')}</p>
           <p className="mt-6 max-w-2xl font-semibold">{t('home.hero.closing')}</p>
-          <PageLink page="home" hash="erstgespraech" className="btn-primary mt-10">
-            {t('home.hero.cta')}
-          </PageLink>
         </div>
         <div className="hidden lg:block">
           <StructureGraphic />

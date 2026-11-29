@@ -13,6 +13,7 @@ const NAV: { key: string; page: PageKey; hash?: string }[] = [
   { key: 'method', page: 'home', hash: 'arbeitsweise' },
   { key: 'models', page: 'models' },
   { key: 'projects', page: 'projects' },
+  { key: 'academy', page: 'academy' },
   { key: 'contact', page: 'contact' },
 ]
 

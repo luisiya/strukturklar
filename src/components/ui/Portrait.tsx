@@ -1,9 +1,9 @@
-const src = (w: number) => `${import.meta.env.BASE_URL}images/anastasiia-gurina-kontakt-${w}.jpg`
+const src = (w: number) => `${import.meta.env.BASE_URL}images/anastasiia-gurina-neu-${w}.jpg`
 
 const Portrait = ({ alt, className = '' }: { alt: string; className?: string }) => (
   <img
     src={src(480)}
-    srcSet={`${src(480)} 480w, ${src(636)} 636w`}
+    srcSet={`${src(480)} 480w, ${src(960)} 960w`}
     sizes="(min-width: 1024px) 360px, 80vw"
     alt={alt}
     width={480}

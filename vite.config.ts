@@ -50,11 +50,34 @@ const content = (showDrafts: boolean): Plugin => ({
   },
 })
 
+// Cloudflare Web Analytics beacon (cookieless). Only in live builds, not in the noindex preview.
+const analytics = (token: string): Plugin => ({
+  name: 'cloudflare-analytics',
+  transformIndexHtml: () =>
+    token
+      ? [
+          {
+            tag: 'script',
+            attrs: {
+              defer: true,
+              src: 'https://static.cloudflareinsights.com/beacon.min.js',
+              'data-cf-beacon': JSON.stringify({ token, spa: true }),
+            },
+            injectTo: 'body',
+          },
+        ]
+      : [],
+})
+
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '')
   return {
-    plugins: [content(env.VITE_SHOW_DRAFTS === 'true'), react()],
+    plugins: [
+      content(env.VITE_SHOW_DRAFTS === 'true'),
+      react(),
+      analytics(env.VITE_NOINDEX === 'true' ? '' : env.VITE_CF_ANALYTICS_TOKEN ?? ''),
+    ],
     // Served from the root of strukturklar.com (public/CNAME); set BASE_PATH for a sub-path.
     base: env.BASE_PATH || '/',
   }

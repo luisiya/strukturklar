@@ -3,6 +3,7 @@ import Section from '../ui/Section'
 import SectionHeader from '../ui/SectionHeader'
 import Flow from '../ui/Flow'
 import CopyEmail from '../ui/CopyEmail'
+import PageLink from '../ui/PageLink'
 
 export const DecisionSupport = () => {
   const { t, tm } = useT()
@@ -126,6 +127,45 @@ export const Check = () => {
           <CopyEmail />
         </div>
       </div>
+    </Section>
+  )
+}
+
+// Compact, visible statement of the tax and legal boundaries right below the hero.
+export const Boundaries = () => {
+  const { t } = useT()
+  return (
+    <section aria-labelledby="boundaries-heading" className="border-b border-line bg-surface">
+      <div className="container-page py-8 sm:py-10">
+        <div className="flex flex-col gap-4 border-l-2 border-petrol pl-5 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+          <div>
+            <h2 id="boundaries-heading" className="text-lg font-semibold leading-snug">
+              {t('home.boundaries.heading')}
+            </h2>
+            <p className="mt-2 max-w-3xl text-ink-soft">{t('home.boundaries.text')}</p>
+          </div>
+          <PageLink page="scope" className="link shrink-0 whitespace-nowrap text-sm">
+            {t('home.boundaries.link')}
+          </PageLink>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export const AcademyTeaser = () => {
+  const { t } = useT()
+  return (
+    <Section labelledBy="academy-teaser-heading">
+      <SectionHeader
+        id="academy-teaser-heading"
+        label={t('academy.teaser.label')}
+        heading={t('academy.teaser.heading')}
+        intro={t('academy.teaser.text')}
+      />
+      <PageLink page="academy" className="btn-secondary mt-8">
+        {t('academy.teaser.cta')}
+      </PageLink>
     </Section>
   )
 }

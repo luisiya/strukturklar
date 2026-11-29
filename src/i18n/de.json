@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "StrukturKlar – Wirtschaftliche Analyse und Entscheidungsgrundlagen",
-      "description": "Wirtschaftliche Analyse, systemisches Denken und fundierte Entscheidungsgrundlagen: StrukturKlar analysiert Strukturen, Prozesse, Ressourcen und Risiken und entwickelt nachvollziehbare Handlungsmöglichkeiten."
+      "title": "StrukturKlar | Wirtschaftliche und organisatorische Analyse",
+      "description": "Betriebswirtschaftliche und organisatorische Analysen in Leipzig. Keine Steuerberatung, keine Rechtsberatung und keine Rechtsdienstleistungen."
     },
     "about": {
       "title": "Über mich",
@@ -29,7 +29,7 @@
       "description": "Eine komplexe Fragestellung? Beginnen wir mit einer klaren Struktur. Kontakt zu StrukturKlar – Anastasiia Gurina, Leipzig."
     },
     "scope": {
-      "title": "Leistungsabgrenzung",
+      "title": "Keine Steuerberatung und keine Rechtsberatung",
       "description": "Was StrukturKlar leistet – und was nicht: wirtschaftliche, organisatorische und konzeptionelle Analysen, keine Steuer- oder Rechtsberatung."
     },
     "impressum": {
@@ -43,6 +43,10 @@
     "notFound": {
       "title": "Seite nicht gefunden",
       "description": "Die angeforderte Seite wurde nicht gefunden."
+    },
+    "academy": {
+      "title": "Akademie",
+      "description": "StrukturKlar Akademie: praxisorientierte Lernangebote zu wirtschaftlichen, finanziellen, organisatorischen und analytischen Themen – Lehrangebote, Vorträge und Denkwerkstatt."
     }
   },
   "nav": {
@@ -60,7 +64,9 @@
     "main": "Hauptnavigation",
     "homeLink": "StrukturKlar – Startseite",
     "services": "Leistungen",
-    "method": "Arbeitsweise"
+    "method": "Arbeitsweise",
+    "academy": "Akademie",
+    "scope": "Leistungsabgrenzung"
   },
   "footer": {
     "tagline": "Komplexität verstehen. Strukturen erkennen. Möglichkeiten entwickeln.",
@@ -97,7 +103,8 @@
     "legalGermanOnly": "Die rechtlichen Texte sind nur auf Deutsch verfügbar; maßgeblich ist die deutsche Fassung.",
     "draft": "Entwurf",
     "copyEmail": "E-Mail-Adresse kopieren",
-    "emailCopied": "Kopiert"
+    "emailCopied": "Kopiert",
+    "writeEmail": "E-Mail schreiben"
   },
   "home": {
     "hero": {
@@ -110,8 +117,7 @@
         "StrukturKlar macht komplexe wirtschaftliche und organisatorische Situationen verständlich und schafft eine fundierte Grundlage für bessere Entscheidungen und nachhaltige Weiterentwicklung."
       ],
       "focus": "Ich analysiere Strukturen, Prozesse, Ressourcen und Risiken. Daraus entwickle ich nachvollziehbare Handlungsmöglichkeiten und konzeptionelle Lösungsansätze.",
-      "closing": "Von der Analyse zur Perspektive. Von der Perspektive zur Entscheidung.",
-      "cta": "Kostenfreies Erstgespräch vereinbaren"
+      "closing": "Von der Analyse zur Perspektive. Von der Perspektive zur Entscheidung."
     },
     "when": {
       "label": "Wann StrukturKlar sinnvoll ist",
@@ -131,7 +137,7 @@
         "Sie benötigen eine strukturierte Grundlage für eine wichtige Entscheidung.",
         "Sie möchten vorhandene Ressourcen gezielter einsetzen und neue Entwicklungsmöglichkeiten erkennen."
       ],
-      "goal": "Das Ziel: Nicht nur einzelne Symptome betrachten, sondern die gesamte Ausgangssituation verstehen."
+      "goal": "Das Ziel: Nicht nur einzelne Symptome betrachten, sondern die wesentlichen wirtschaftlichen und organisatorischen Zusammenhänge im vereinbarten Untersuchungsbereich verstehen."
     },
     "services": {
       "label": "Was StrukturKlar macht",
@@ -181,7 +187,7 @@
             "Strukturierung komplexer Fragestellungen",
             "Vergleich unterschiedlicher Handlungsoptionen",
             "Standort- und Raumfragen aus wirtschaftlicher Perspektive",
-            "Investitions- und Kostenbetrachtungen",
+            "Wirtschaftliche Betrachtung betrieblicher Investitionsvorhaben und deren Kostenwirkungen",
             "Angebotsvergleiche",
             "Risiko- und Folgenanalysen",
             "Vorbereitung unternehmerischer Gespräche und Entscheidungen"
@@ -382,6 +388,11 @@
         "Könnte eine weiterführende Analyse sinnvoll sein?"
       ],
       "format": "Das Erstgespräch dauert bis zu 30 Minuten und findet online oder telefonisch statt."
+    },
+    "boundaries": {
+      "heading": "Keine Steuerberatung. Keine Rechtsberatung. Keine Rechtsdienstleistungen.",
+      "text": "StrukturKlar bietet betriebswirtschaftliche, finanzwirtschaftliche und organisatorische Analysen sowie konzeptionelle Entscheidungsunterstützung.",
+      "link": "Zur Leistungsabgrenzung"
     }
   },
   "about": {
@@ -406,10 +417,6 @@
     "photoAlt": "Porträt von Anastasiia Gurina",
     "backgroundHeading": "Akademischer und beruflicher Hintergrund",
     "background": [
-      {
-        "title": "Internationale Wirtschaft und Finanzen",
-        "text": "Diplom-Spezialistin für Wirtschaft und Finanzen, Kyiv, 2006. Akademischer Abschluss mit Auszeichnung; Zeugnisbewertung durch die Zentralstelle für ausländisches Bildungswesen (ZAB). Der Abschluss ist in Deutschland auf Bachelor-Niveau eingeordnet."
-      },
       {
         "title": "Steuerfachangestellte",
         "text": "Berufliche Qualifikation im deutschen Steuerfachbereich, 2015."
@@ -443,7 +450,14 @@
       "Englisch",
       "Ukrainisch",
       "Russisch"
-    ]
+    ],
+    "education": {
+      "heading": "Akademische Ausbildung",
+      "degree": "Bachelor für Finanzwesen (bakalavr finansiv), Fachrichtung Internationale Wirtschaft und Finanzen",
+      "school": "Interregionale Akademie für Personalmanagement, Kyjiw, Ukraine",
+      "year": "Abschluss mit Auszeichnung, 2006",
+      "zab": "Zeugnisbewertung durch die Zentralstelle für ausländisches Bildungswesen (ZAB): Einordnung auf Bachelor-Ebene."
+    }
   },
   "development": {
     "label": "In Entwicklung",
@@ -612,8 +626,8 @@
   },
   "scope": {
     "label": "Rechtliches",
-    "heading": "Leistungsabgrenzung",
-    "subheading": "Was StrukturKlar leistet – und was nicht.",
+    "heading": "Keine Steuerberatung und keine Rechtsberatung",
+    "subheading": "Leistungsabgrenzung: Was StrukturKlar leistet – und was nicht.",
     "text": [
       "StrukturKlar bietet eigenständige wirtschaftliche, organisatorische und konzeptionelle Analyseleistungen an.",
       "Der Schwerpunkt liegt auf der systematischen Untersuchung wirtschaftlicher und organisatorischer Zusammenhänge, der Strukturierung komplexer Fragestellungen, der Entwicklung möglicher Handlungsoptionen und der Aufbereitung nachvollziehbarer Entscheidungsgrundlagen."
@@ -630,23 +644,22 @@
       "Erstellung analytischer Auswertungen und Entscheidungsgrundlagen."
     ],
     "notOfferedHeading": "Nicht Gegenstand der Leistungen",
-    "notOfferedIntro": "StrukturKlar erbringt keine:",
+    "notOfferedIntro": "Ausdrücklich nicht Gegenstand der Leistungen von StrukturKlar sind:",
     "notOffered": [
-      "Steuerberatung oder sonstige geschäftsmäßige Hilfeleistung in Steuersachen, soweit diese dem Steuerberatungsgesetz unterliegt;",
-      "Rechtsberatung oder rechtliche Prüfung individueller Sachverhalte, soweit diese dem Rechtsdienstleistungsgesetz unterliegt;",
-      "Erstellung von Steuererklärungen oder Jahresabschlüssen für Dritte;",
-      "laufende Finanz-, Lohn- oder Anlagenbuchhaltung als eigenständige Dienstleistung;",
-      "Lohnabrechnung;",
-      "Wirtschaftsprüfung oder gesetzliche Abschlussprüfung;",
-      "Immobilienvermittlung oder Maklertätigkeit;",
-      "Vertretung gegenüber Behörden, Gerichten, Vermietern oder sonstigen Dritten in rechtlichen oder steuerlichen Angelegenheiten;",
-      "Übernahme der operativen Geschäftsführung oder der unternehmerischen Entscheidungsverantwortung."
+      "Keine Steuerberatung und keine Steuerberaterleistungen.",
+      "Keine Rechtsberatung und keine Rechtsdienstleistungen.",
+      "Keine Erstellung von Steuererklärungen und Jahresabschlüssen.",
+      "Keine laufende Buchführung und Lohnabrechnung.",
+      "Keine Immobilienvermittlung.",
+      "Keine Finanz-, Anlage- oder Versicherungsvermittlung.",
+      "Keine operative Ausführung steuerlicher, rechtlicher oder sonstiger Fachleistungen."
     ],
     "closing": [
       "Die Analyse erfolgt auf Grundlage der vom Auftraggeber bereitgestellten Informationen und des vereinbarten Leistungsumfangs.",
       "Die Ergebnisse stellen analytische Einschätzungen und konzeptionelle Handlungsmöglichkeiten dar. Sie ersetzen keine spezialisierten Leistungen zugelassener Berufsgruppen. Die unternehmerische Entscheidung und Umsetzung verbleiben beim Auftraggeber.",
       "Der konkrete Leistungsumfang wird vor Beginn eines Projekts schriftlich vereinbart."
-    ]
+    ],
+    "specialists": "Bei spezialisierten steuerlichen oder rechtlichen Fragen wenden Sie sich bitte an entsprechend qualifizierte Fachleute, insbesondere Steuerberaterinnen und Steuerberater oder Rechtsanwältinnen und Rechtsanwälte."
   },
   "notFound": {
     "heading": "Diese Seite gibt es nicht.",
@@ -671,10 +684,108 @@
     "subject": "StrukturKlar: Anfrage Erstgespräch von",
     "success": "Vielen Dank. Ihre Anfrage ist angekommen. Nach Prüfung melde ich mich bei Ihnen.",
     "notes": [
-      "Das kostenfreie Erstgespräch dauert bis zu 30 Minuten und dient der ersten Orientierung und Auftragsklärung. Es beinhaltet keine vollständige Analyse, keine individuelle Fachberatung und keine ausgearbeitete Handlungsempfehlung.",
-      "Die Übermittlung Ihrer Anfrage stellt noch keine Terminbestätigung dar. Nach Prüfung Ihrer Anfrage melden wir uns zur Abstimmung eines möglichen Gesprächstermins.",
+      "Das kostenfreie Erstgespräch dauert bis zu 30 Minuten und dient ausschließlich dem ersten Kennenlernen und der Klärung Ihrer Fragestellung. Es beinhaltet keine vollständige Analyse, keine individuelle Fachberatung und keine ausgearbeitete Handlungsempfehlung.",
+      "Schreiben Sie mir dazu direkt per E-Mail. Den Termin für das Gespräch stimme ich anschließend persönlich mit Ihnen ab.",
       "Bitte übermitteln Sie per E-Mail keine vertraulichen Unterlagen oder personenbezogenen Daten Dritter."
     ],
-    "copyHint": "Bitte senden Sie Ihre Anfrage per E-Mail. Kopieren Sie dazu die Adresse und fügen Sie sie in Ihr E-Mail-Programm ein."
+    "copyHint": "Bitte senden Sie Ihre Anfrage per E-Mail – über den Link öffnen Sie direkt eine neue Nachricht, oder Sie kopieren die Adresse in Ihr E-Mail-Programm."
+  },
+  "academy": {
+    "label": "StrukturKlar Akademie",
+    "heading": "StrukturKlar Akademie",
+    "intro": "Bildung, Wissensvermittlung und Entwicklung von Handlungskompetenz.",
+    "aboutHeading": "Über die Akademie",
+    "about": [
+      "Die StrukturKlar Akademie entwickelt praxisorientierte Lernangebote zu wirtschaftlichen, finanziellen, organisatorischen und analytischen Themen. Im Mittelpunkt stehen verständliche Wissensvermittlung, vernetztes Denken, praktische Methoden und die Entwicklung von Handlungskompetenz.",
+      "Die StrukturKlar Akademie ist mein Bildungsbereich für die Entwicklung und Durchführung eigener Lehrangebote. Sie ist keine staatlich anerkannte oder akkreditierte Bildungseinrichtung."
+    ],
+    "directions": [
+      {
+        "title": "StrukturKlar",
+        "text": "Analyse und konzeptionelle Entscheidungsunterstützung."
+      },
+      {
+        "title": "StrukturKlar Akademie",
+        "text": "Bildung, Wissensvermittlung und Entwicklung von Handlungskompetenz."
+      }
+    ],
+    "statusLabels": {
+      "development": "Themen in Entwicklung",
+      "preparation": "Kurskonzepte in Vorbereitung",
+      "planned": "Geplante Lehrangebote",
+      "available": "Lehrangebote verfügbar"
+    },
+    "topics": {
+      "label": "Themenfelder und Kurskonzepte",
+      "status": "preparation",
+      "heading": "Ziele erkennen, definieren und erreichen – von der Idee zur Umsetzung.",
+      "text": [
+        "Ich entwickle eigene Lernangebote, statt bestehende Standardkurse zu wiederholen.",
+        "Es geht nicht darum, nur einzelne Werkzeuge zu vermitteln. Es geht darum, Zusammenhänge zu erkennen, Ziele zu formulieren, Möglichkeiten und Grenzen einzuschätzen, geeignete Optionen auszuwählen und konsequent auf ein Ergebnis hinzuarbeiten."
+      ],
+      "items": [
+        "Zieldefinition und Zielorientierung",
+        "Strategisches Denken und vorausschauende Planung",
+        "Entscheidungsfindung in komplexen Situationen",
+        "Ressourcen sinnvoll einsetzen",
+        "Risiken erkennen und Szenarien entwickeln",
+        "Vorhaben strukturieren und umsetzen",
+        "Selbstorganisation und persönliche Handlungskompetenz",
+        "Systemisches Denken und Zusammenhänge verstehen"
+      ],
+      "note": "Perspektivisch können diese Themen zu eigenen Lernprogrammen mit praktischen Übungen und eigenen Denkmodellen verbunden werden."
+    },
+    "future": {
+      "label": "Wirtschaft, Organisation und Zukunftskompetenzen",
+      "status": "development",
+      "heading": "Weitere Themenfelder, die ich schrittweise erarbeite.",
+      "text": [
+        "Keine Kopie klassischer Kurse zu Buchhaltung, Excel, Controlling oder Projektmanagement, sondern eigenständige Programme mit eigener Methodik und eigenen Inhalten."
+      ],
+      "items": [
+        "Wirtschaftliches Denken und bewusster Ressourceneinsatz",
+        "Organisations- und Prozessverständnis",
+        "Risiko- und Szenariodenken",
+        "Zukunftsfähigkeit und nachhaltiger Umgang mit Ressourcen",
+        "Daten und Informationen als Grundlage für Entscheidungen",
+        "Projekt- und Vorhabensteuerung"
+      ]
+    },
+    "teaching": {
+      "label": "Lehrangebote für Bildungsträger und Unternehmen",
+      "status": "planned",
+      "heading": "Zusammenarbeit mit Bildungsträgern, Akademien, Bildungszentren und Unternehmen.",
+      "text": [
+        "Ich bin an einer Zusammenarbeit als Dozentin, Kursleiterin oder Trainerin interessiert."
+      ],
+      "formatsHeading": "Mögliche Formate",
+      "items": [
+        "Präsenzunterricht in Leipzig",
+        "Online-Seminare",
+        "Hybridunterricht",
+        "Kompaktseminare",
+        "Inhouse-Schulungen",
+        "Vorträge und Workshops"
+      ],
+      "cta": "Zusammenarbeit anfragen"
+    },
+    "workshop": {
+      "label": "Denkwerkstatt",
+      "status": "planned",
+      "heading": "Denkwerkstatt – gemeinsam denken, diskutieren und neue Perspektiven entwickeln.",
+      "text": [
+        "Vorträge, Gespräche und Diskussionsveranstaltungen für den offenen fachlichen Austausch.",
+        "Perspektivisch sind thematische Treffen, Vorträge und Diskussionen geplant, in denen aktuelle wirtschaftliche, gesellschaftliche, organisatorische und ökologische Fragen besprochen, unterschiedliche Sichtweisen analysiert und gemeinsam Lösungsansätze gesucht werden."
+      ],
+      "cta": "Beiträge der Denkwerkstatt ansehen"
+    },
+    "programsHeading": "Aktuelle Lehrangebote und Termine",
+    "programs": [],
+    "teaser": {
+      "label": "StrukturKlar Akademie",
+      "heading": "Bildung, Wissensvermittlung und Entwicklung von Handlungskompetenz.",
+      "text": "Neben der Analyse entwickle ich unter dem Namen StrukturKlar Akademie eigene praxisorientierte Lernangebote, Vorträge und Seminare.",
+      "cta": "Zur Akademie"
+    }
   }
 }

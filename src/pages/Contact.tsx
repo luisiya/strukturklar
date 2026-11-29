@@ -9,7 +9,7 @@ import Section from '../components/ui/Section'
 import PageLink from '../components/ui/PageLink'
 import CopyEmail from '../components/ui/CopyEmail'
 
-const photo = (w: number) => `${import.meta.env.BASE_URL}images/anastasiia-gurina-sw-${w}.jpg`
+const photo = (w: number) => `${import.meta.env.BASE_URL}images/anastasiia-gurina-neu-${w}.jpg`
 
 const Contact = () => {
   const { t, lang } = useT()
@@ -49,7 +49,7 @@ const Contact = () => {
             <p className="text-sm text-ink-muted">
               {t('contact.scopeHint')}{' '}
               <PageLink page="scope" className="link">
-                {t('scope.heading')}
+                {t('nav.scope')}
               </PageLink>
             </p>
           </div>

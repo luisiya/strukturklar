@@ -6,6 +6,7 @@ export const PAGES = {
   models: 'denkmodelle',
   projects: 'projects',
   workshop: 'denkwerkstatt',
+  academy: 'akademie',
   development: 'in-entwicklung',
   contact: 'kontakt',
   scope: 'leistungsabgrenzung',

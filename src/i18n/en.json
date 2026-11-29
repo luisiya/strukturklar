@@ -1,8 +1,8 @@
 {
   "meta": {
     "home": {
-      "title": "StrukturKlar – Economic analysis and decision-making foundations",
-      "description": "Economic analysis, systemic thinking and sound decision-making foundations: StrukturKlar analyses structures, processes, resources and risks and develops comprehensible courses of action."
+      "title": "StrukturKlar | Economic and organisational analysis",
+      "description": "Business and organisational analyses in Leipzig. No tax advice, no legal advice and no legal services."
     },
     "about": {
       "title": "About me",
@@ -29,7 +29,7 @@
       "description": "A complex question? Let's start with a clear structure. Contact StrukturKlar – Anastasiia Gurina, Leipzig."
     },
     "scope": {
-      "title": "Scope of services",
+      "title": "No tax advice and no legal advice",
       "description": "What StrukturKlar does – and what it does not: economic, organisational and conceptual analyses, no tax or legal advice."
     },
     "impressum": {
@@ -43,6 +43,10 @@
     "notFound": {
       "title": "Page not found",
       "description": "The requested page could not be found."
+    },
+    "academy": {
+      "title": "Academy",
+      "description": "StrukturKlar Akademie: practice-oriented learning offers on economic, financial, organisational and analytical topics – courses, talks and Thinking workshop."
     }
   },
   "nav": {
@@ -60,7 +64,9 @@
     "main": "Main navigation",
     "homeLink": "StrukturKlar – Home",
     "services": "Services",
-    "method": "Approach"
+    "method": "Approach",
+    "academy": "Academy",
+    "scope": "Scope of services"
   },
   "footer": {
     "tagline": "Understand complexity. Recognise structures. Develop possibilities.",
@@ -97,7 +103,8 @@
     "legalGermanOnly": "The legal texts are available in German only; the German version is authoritative.",
     "draft": "Draft",
     "copyEmail": "Copy email address",
-    "emailCopied": "Copied"
+    "emailCopied": "Copied",
+    "writeEmail": "Write an email"
   },
   "home": {
     "hero": {
@@ -110,8 +117,7 @@
         "StrukturKlar makes complex economic and organisational situations understandable and creates a sound basis for better decisions and sustainable development."
       ],
       "focus": "I analyse structures, processes, resources and risks. From this, I develop comprehensible courses of action and conceptual solution approaches.",
-      "closing": "From analysis to perspective. From perspective to decision.",
-      "cta": "Book a free initial consultation"
+      "closing": "From analysis to perspective. From perspective to decision."
     },
     "when": {
       "label": "When StrukturKlar makes sense",
@@ -131,7 +137,7 @@
         "You need a structured basis for an important decision.",
         "You want to use existing resources more purposefully and identify new development opportunities."
       ],
-      "goal": "The goal: not just looking at individual symptoms, but understanding the entire starting situation."
+      "goal": "The goal: not just looking at individual symptoms, but understanding the essential economic and organisational relationships within the agreed scope of the review."
     },
     "services": {
       "label": "What StrukturKlar does",
@@ -181,7 +187,7 @@
             "Structuring complex questions",
             "Comparison of different courses of action",
             "Location and premises questions from an economic perspective",
-            "Investment and cost assessments",
+            "Economic assessment of business investment projects and their cost effects",
             "Comparison of offers",
             "Risk and impact analyses",
             "Preparation of business discussions and decisions"
@@ -382,6 +388,11 @@
         "Could a further analysis make sense?"
       ],
       "format": "The initial consultation lasts up to 30 minutes and takes place online or by phone."
+    },
+    "boundaries": {
+      "heading": "No tax advice. No legal advice. No legal services.",
+      "text": "StrukturKlar offers business, financial and organisational analyses as well as conceptual decision support.",
+      "link": "To the scope of services"
     }
   },
   "about": {
@@ -406,10 +417,6 @@
     "photoAlt": "Portrait of Anastasiia Gurina",
     "backgroundHeading": "Academic and professional background",
     "background": [
-      {
-        "title": "International economics and finance",
-        "text": "Specialist Diploma in Economics and Finance (Diplom-Spezialistin), Kyiv, 2006. Academic degree with honours; credential evaluation by the Central Office for Foreign Education (ZAB). In Germany, the degree is classified at bachelor's level."
-      },
       {
         "title": "Tax clerk (Steuerfachangestellte)",
         "text": "Professional qualification in the German tax field, 2015."
@@ -443,7 +450,14 @@
       "English",
       "Ukrainian",
       "Russian"
-    ]
+    ],
+    "education": {
+      "heading": "Academic education",
+      "degree": "Bachelor of Finance (bakalavr finansiv), specialisation in International Economics and Finance",
+      "school": "Interregional Academy of Personnel Management, Kyiv, Ukraine",
+      "year": "Graduated with honours, 2006",
+      "zab": "Credential evaluation by the Central Office for Foreign Education (ZAB): classified at bachelor's level."
+    }
   },
   "development": {
     "label": "In development",
@@ -612,8 +626,8 @@
   },
   "scope": {
     "label": "Legal",
-    "heading": "Scope of services",
-    "subheading": "What StrukturKlar does – and what it does not.",
+    "heading": "No tax advice and no legal advice",
+    "subheading": "Scope of services: what StrukturKlar does – and what it does not.",
     "text": [
       "StrukturKlar offers independent economic, organisational and conceptual analysis services.",
       "The focus is on the systematic examination of economic and organisational interrelationships, the structuring of complex questions, the development of possible courses of action and the preparation of comprehensible decision-making foundations."
@@ -630,23 +644,22 @@
       "preparation of analytical evaluations and decision-making foundations."
     ],
     "notOfferedHeading": "Not part of the services",
-    "notOfferedIntro": "StrukturKlar does not provide:",
+    "notOfferedIntro": "The following are expressly not part of StrukturKlar's services:",
     "notOffered": [
-      "tax advice or other professional assistance in tax matters, insofar as this is subject to the German Tax Advisory Act (Steuerberatungsgesetz);",
-      "legal advice or legal review of individual cases, insofar as this is subject to the German Legal Services Act (Rechtsdienstleistungsgesetz);",
-      "preparation of tax returns or annual financial statements for third parties;",
-      "ongoing financial, payroll or fixed asset accounting as a stand-alone service;",
-      "payroll processing;",
-      "auditing or statutory audits of financial statements;",
-      "real estate brokerage or agency activities;",
-      "representation before authorities, courts, landlords or other third parties in legal or tax matters;",
-      "assumption of operational management or of responsibility for business decisions."
+      "No tax advice and no tax adviser services.",
+      "No legal advice and no legal services.",
+      "No preparation of tax returns or annual financial statements.",
+      "No ongoing bookkeeping or payroll processing.",
+      "No real estate brokerage.",
+      "No brokerage of financial products, investments or insurance.",
+      "No operational performance of tax, legal or other specialist services."
     ],
     "closing": [
       "The analysis is based on the information provided by the client and the agreed scope of services.",
       "The results are analytical assessments and conceptual courses of action. They do not replace specialised services of licensed professions. The business decision and its implementation remain with the client.",
       "The specific scope of services is agreed in writing before a project begins."
-    ]
+    ],
+    "specialists": "For specialised tax or legal questions, please consult appropriately qualified professionals, in particular tax advisers or lawyers."
   },
   "notFound": {
     "heading": "This page does not exist.",
@@ -671,10 +684,108 @@
     "subject": "StrukturKlar: initial consultation request from",
     "success": "Thank you. Your request has arrived. I will get back to you after reviewing it.",
     "notes": [
-      "The free initial consultation lasts up to 30 minutes and serves as a first orientation and clarification of the assignment. It does not include a full analysis, individual specialist advice or a worked-out recommendation.",
-      "Submitting your request does not yet confirm an appointment. After reviewing your request, we will get in touch to arrange a possible date.",
+      "The free initial consultation lasts up to 30 minutes and serves solely as a first introduction and to clarify your question. It does not include a full analysis, individual specialist advice or a worked-out recommendation.",
+      "To arrange it, write to me directly by email. I will then personally agree the date of the conversation with you.",
       "Please do not send confidential documents or personal data of third parties by email."
     ],
-    "copyHint": "Please send your request by email. Copy the address and paste it into your email program."
+    "copyHint": "Please send your request by email – the link opens a new message directly, or you can copy the address into your email program."
+  },
+  "academy": {
+    "label": "StrukturKlar Akademie",
+    "heading": "StrukturKlar Akademie",
+    "intro": "Education, knowledge transfer and development of practical competence.",
+    "aboutHeading": "About the Academy",
+    "about": [
+      "StrukturKlar Akademie develops practice-oriented learning offers on economic, financial, organisational and analytical topics. The focus is on clear knowledge transfer, connected thinking, practical methods and the development of practical competence.",
+      "StrukturKlar Akademie is my educational area for developing and delivering my own courses. It is not a state-recognised or accredited educational institution."
+    ],
+    "directions": [
+      {
+        "title": "StrukturKlar",
+        "text": "Analysis and conceptual decision support."
+      },
+      {
+        "title": "StrukturKlar Akademie",
+        "text": "Education, knowledge transfer and development of practical competence."
+      }
+    ],
+    "statusLabels": {
+      "development": "Topics in development",
+      "preparation": "Course concepts in preparation",
+      "planned": "Planned courses",
+      "available": "Courses available"
+    },
+    "topics": {
+      "label": "Topic areas and course concepts",
+      "status": "preparation",
+      "heading": "Recognising, defining and achieving goals – from idea to implementation.",
+      "text": [
+        "I develop my own learning offers rather than repeating existing standard courses.",
+        "It is not just about teaching individual tools. It is about recognising relationships, formulating goals, assessing possibilities and limits, choosing suitable options and working consistently towards a result."
+      ],
+      "items": [
+        "Defining goals and goal orientation",
+        "Strategic thinking and forward-looking planning",
+        "Decision-making in complex situations",
+        "Using resources wisely",
+        "Recognising risks and developing scenarios",
+        "Structuring and implementing projects",
+        "Self-organisation and personal practical competence",
+        "Systemic thinking and understanding relationships"
+      ],
+      "note": "In the future, these topics may be combined into dedicated learning programmes with practical exercises and my own thinking models."
+    },
+    "future": {
+      "label": "Economy, organisation and future skills",
+      "status": "development",
+      "heading": "Further topic areas I am developing step by step.",
+      "text": [
+        "Not a copy of classic courses on bookkeeping, Excel, controlling or project management, but independent programmes with their own methodology and content."
+      ],
+      "items": [
+        "Economic thinking and conscious use of resources",
+        "Understanding organisations and processes",
+        "Risk and scenario thinking",
+        "Future viability and sustainable use of resources",
+        "Data and information as a basis for decisions",
+        "Project and initiative management"
+      ]
+    },
+    "teaching": {
+      "label": "Courses for educational providers and companies",
+      "status": "planned",
+      "heading": "Cooperation with educational providers, academies, education centres and companies.",
+      "text": [
+        "I am interested in working together as a lecturer, course leader or trainer."
+      ],
+      "formatsHeading": "Possible formats",
+      "items": [
+        "Classroom teaching in Leipzig",
+        "Online seminars",
+        "Hybrid teaching",
+        "Compact seminars",
+        "In-house training",
+        "Talks and workshops"
+      ],
+      "cta": "Enquire about cooperation"
+    },
+    "workshop": {
+      "label": "Thinking workshop",
+      "status": "planned",
+      "heading": "Thinking workshop – thinking, discussing and developing new perspectives together.",
+      "text": [
+        "Talks, conversations and discussion events for open professional exchange.",
+        "Thematic meetings, talks and discussions are planned for the future, in which current economic, social, organisational and ecological questions are discussed, different viewpoints are analysed and solutions are sought together."
+      ],
+      "cta": "View Thinking workshop articles"
+    },
+    "programsHeading": "Current courses and dates",
+    "programs": [],
+    "teaser": {
+      "label": "StrukturKlar Akademie",
+      "heading": "Education, knowledge transfer and development of practical competence.",
+      "text": "Alongside analysis, I develop my own practice-oriented learning offers, talks and seminars under the name StrukturKlar Akademie.",
+      "cta": "To the Academy"
+    }
   }
 }

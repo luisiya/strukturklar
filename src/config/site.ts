@@ -48,4 +48,6 @@ export const site = {
   web3formsKey: import.meta.env.VITE_WEB3FORMS_KEY ?? '',
   // Mailbox host per the MX record (parkmail.dynadot.com); named in the Datenschutz text, confirm with the owner
   mailProvider: 'Dynadot, USA',
+  // Cloudflare Web Analytics site token (public, set in .env). Turns on the beacon and its Datenschutz section.
+  analytics: Boolean(import.meta.env.VITE_CF_ANALYTICS_TOKEN),
 }
