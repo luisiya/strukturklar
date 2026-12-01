@@ -7,6 +7,7 @@ export const PAGES = {
   projects: 'projects',
   workshop: 'denkwerkstatt',
   academy: 'akademie',
+  program: 'akademie/beruflich-ankommen',
   development: 'in-entwicklung',
   contact: 'kontakt',
   scope: 'leistungsabgrenzung',

@@ -4,7 +4,6 @@ import { localePath } from '../lib/paths'
 import { breadcrumbs } from '../lib/breadcrumbs'
 import PageHeader from '../components/ui/PageHeader'
 import Portrait from '../components/ui/Portrait'
-import Badge from '../components/ui/Badge'
 import PageLink from '../components/ui/PageLink'
 import Section from '../components/ui/Section'
 
@@ -16,6 +15,41 @@ const Chips = ({ items }: { items: string[] }) => (
       </li>
     ))}
   </ul>
+)
+
+interface Dated {
+  period: string
+  title: string
+  subtitle?: string
+  text?: string[] | string
+}
+
+interface Career {
+  period: string
+  org: string
+  role: string
+  text: string[]
+}
+
+// Year column on the left, entry on the right; stacks on small screens.
+const Timeline = ({ items }: { items: Dated[] }) => (
+  <ol className="mt-10 divide-y divide-line border-y border-line">
+    {items.map((item) => (
+      <li key={item.period + item.title} className="grid gap-1 py-5 sm:grid-cols-[9rem_1fr] sm:gap-6">
+        <span className="text-sm font-semibold tabular-nums text-petrol sm:pt-0.5">{item.period}</span>
+        <div className="max-w-prose">
+          <p className="font-semibold leading-snug text-ink">{item.title}</p>
+          {item.subtitle && <p className="mt-1 text-ink-soft">{item.subtitle}</p>}
+          {item.text &&
+            (Array.isArray(item.text) ? item.text : [item.text]).map((p) => (
+              <p key={p} className="mt-2 text-[0.95rem] leading-relaxed text-ink-soft">
+                {p}
+              </p>
+            ))}
+        </div>
+      </li>
+    ))}
+  </ol>
 )
 
 const About = () => {
@@ -50,15 +84,6 @@ const About = () => {
                 </p>
               ))}
             </div>
-            <h3 className="label mb-4 mt-10 text-ink-muted">{t('about.tasksHeading')}</h3>
-            <ul className="max-w-prose space-y-2">
-              {tm<string[]>('about.tasks').map((item) => (
-                <li key={item} className="flex gap-3 body">
-                  <span aria-hidden="true" className="mt-[0.7em] h-px w-3 shrink-0 bg-petrol" />
-                  {item}
-                </li>
-              ))}
-            </ul>
             <p className="mt-12 max-w-prose border-l-2 border-petrol pl-5 text-xl font-medium leading-snug">
               {t('about.keyPhrase')}
             </p>
@@ -66,44 +91,49 @@ const About = () => {
         </div>
       </Section>
 
-      <Section labelledBy="background-heading" tone="surface">
-        <h2 id="background-heading" className="h2">
-          {t('about.backgroundHeading')}
+      <Section labelledBy="qualifications-heading" tone="surface">
+        <h2 id="qualifications-heading" className="h2">
+          {t('about.qualifications.heading')}
         </h2>
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
-          <div className="card bg-paper p-6 sm:p-7">
-            <h3 className="h3">{t('about.education.heading')}</h3>
-            <p className="mt-3 font-medium leading-snug text-ink">{t('about.education.degree')}</p>
-            <p className="body mt-2">{t('about.education.school')}</p>
-            <p className="body">{t('about.education.year')}</p>
-            <p className="mt-3 text-sm leading-relaxed text-ink-muted">{t('about.education.zab')}</p>
-          </div>
-          {tm<{ title: string; text: string }[]>('about.background').map((item) => (
-            <div key={item.title} className="card bg-paper p-6 sm:p-7">
-              <h3 className="h3">{item.title}</h3>
-              <p className="body mt-3">{item.text}</p>
-            </div>
-          ))}
-        </div>
+        <Timeline items={tm<{ period: string; text: string }[]>('about.qualifications.items').map((q) => ({ period: q.period, title: q.text }))} />
+        <p className="mt-8 max-w-prose border-l-2 border-petrol pl-4 text-sm leading-relaxed text-ink-soft">
+          {t('about.qualifications.zab')}
+        </p>
       </Section>
 
-      <Section labelledBy="experience-heading">
+      <Section labelledBy="career-heading">
+        <h2 id="career-heading" className="h2">
+          {t('about.career.heading')}
+        </h2>
+        <Timeline
+          items={tm<Career[]>('about.career.items').map((c) => ({ period: c.period, title: c.org, subtitle: c.role, text: c.text }))}
+        />
+      </Section>
+
+      <Section labelledBy="engagement-heading" tone="surface">
+        <h2 id="engagement-heading" className="h2 max-w-3xl">
+          {t('about.engagement.heading')}
+        </h2>
+        <p className="lead mt-5 max-w-3xl">{t('about.engagement.intro')}</p>
+        <Timeline items={tm<Dated[]>('about.engagement.items')} />
+      </Section>
+
+      <Section labelledBy="focus-heading">
         <div className="grid gap-12 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <div className="flex flex-wrap items-center gap-3">
-              <h2 id="experience-heading" className="h2">
-                {t('about.growthHeading')}
-              </h2>
-              <Badge tone="ochre">{t('common.inDevelopment')}</Badge>
-            </div>
-            <div className="mt-8 max-w-prose space-y-4">
-              {tm<string[]>('about.growth').map((p) => (
-                <p key={p} className="body">
-                  {p}
-                </p>
+            <h2 id="focus-heading" className="h2">
+              {t('about.focus.heading')}
+            </h2>
+            <p className="body mt-6">{t('about.focus.intro')}</p>
+            <ul className="mt-5 max-w-prose space-y-2">
+              {tm<string[]>('about.focus.items').map((item) => (
+                <li key={item} className="flex gap-3 body">
+                  <span aria-hidden="true" className="mt-[0.7em] h-px w-3 shrink-0 bg-petrol" />
+                  {item}
+                </li>
               ))}
-            </div>
-            <p className="mt-8 max-w-prose font-semibold">{t('about.claim')}</p>
+            </ul>
+            <p className="mt-8 max-w-prose font-semibold">{t('about.focus.closing')}</p>
           </div>
           <div className="space-y-10">
             <div>

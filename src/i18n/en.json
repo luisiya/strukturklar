@@ -47,6 +47,10 @@
     "academy": {
       "title": "Academy",
       "description": "StrukturKlar Akademie: practice-oriented learning offers on economic, financial, organisational and analytical topics – courses, talks and Thinking workshop."
+    },
+    "program": {
+      "title": "Beruflich ankommen",
+      "description": "Beruflich ankommen – a programme of StrukturKlar Akademie: recognising international competences, structuring professional experience and developing realistic career prospects."
     }
   },
   "nav": {
@@ -66,7 +70,8 @@
     "services": "Services",
     "method": "Approach",
     "academy": "Academy",
-    "scope": "Scope of services"
+    "scope": "Scope of services",
+    "program": "Beruflich ankommen"
   },
   "footer": {
     "tagline": "Understand complexity. Recognise structures. Develop possibilities.",
@@ -400,39 +405,212 @@
     "heading": "From figures to structures. From structures to decisions.",
     "text": [
       "I am Anastasiia Gurina – a finance and controlling expert with an academic background in international economics and finance and many years of professional experience in finance, accounting, controlling and organisational management processes.",
-      "My professional career began in Ukraine in 1996. Germany has been my home since 2003, and I have continuously developed my professional qualifications and experience here.",
-      "My professional positions include work in finance and accounting, responsibility for general ledger and fixed asset accounting processes, support for various corporate structures, and tasks in controlling and municipal administration."
-    ],
-    "tasksHeading": "In my work to date, I have, among other things:",
-    "tasks": [
-      "been responsible for and coordinated financial processes and closing work;",
-      "managed extensive client portfolios with different requirements;",
-      "prepared monthly closings, evaluations and management reports;",
-      "analysed financial and organisational interrelationships;",
-      "worked with controlling, management, administration and external specialist bodies;",
-      "coordinated staff professionally and structured work processes;",
-      "developed concepts and decision-making foundations for economic and organisational questions."
+      "My professional career began in Ukraine in 1996. Germany has been my home since 2003, and I have continuously developed my professional qualifications and experience here."
     ],
     "keyPhrase": "What has shaped me most is the combination of financial analysis and organisational thinking: figures never stand in isolation. They reflect processes, decisions, resources and how they interact.",
     "photoAlt": "Portrait of Anastasiia Gurina",
-    "backgroundHeading": "Academic and professional background",
-    "background": [
-      {
-        "title": "Tax clerk (Steuerfachangestellte)",
-        "text": "Professional qualification in the German tax field, 2015."
-      },
-      {
-        "title": "Professional experience",
-        "text": "Many years of work in finance, accounting, controlling and administration, including tasks in group structures and municipal organisations."
-      }
-    ],
-    "growthHeading": "Continuous development",
-    "growth": [
-      "Economic interrelationships change. Analytical methods and digital possibilities are also constantly evolving.",
-      "That is why I continuously expand my knowledge, particularly in data management, data-based process analysis, reporting and digital evaluation methods.",
-      "Further topics such as SQL, data quality and business intelligence applications are part of my ongoing professional development."
-    ],
-    "claim": "My aim: to combine economic experience with analytical thinking and new methodological possibilities.",
+    "qualifications": {
+      "heading": "Education and qualifications",
+      "items": [
+        {
+          "period": "1995–1996",
+          "text": "Vocational training as a secretary-assistant"
+        },
+        {
+          "period": "2006",
+          "text": "Degree in International Economics and Finance, Interregional Academy of Personnel Management (MAUP), Kyiv, Ukraine – graduated 2006, with honours"
+        },
+        {
+          "period": "2008",
+          "text": "German – language courses up to level B1"
+        },
+        {
+          "period": "2009",
+          "text": "German – language course, level B2"
+        },
+        {
+          "period": "2010–2011",
+          "text": "Foreign language correspondence – further training"
+        },
+        {
+          "period": "2012–2013",
+          "text": "Business English, Berlitz – level B2"
+        },
+        {
+          "period": "2013–2015",
+          "text": "Vocational training as a tax clerk (Steuerfachangestellte)"
+        },
+        {
+          "period": "2019",
+          "text": "SAP User Certification – Foundation Level"
+        },
+        {
+          "period": "2019",
+          "text": "Modular further training in accounting, controlling, DATEV and SAP"
+        },
+        {
+          "period": "2019–2020",
+          "text": "Further training as a certified accountant (Geprüfte/r Bilanzbuchhalter/in)"
+        },
+        {
+          "period": "2021–2022",
+          "text": "Professional preparation for the tax adviser examination"
+        },
+        {
+          "period": "2024",
+          "text": "Further training in digitalisation and change processes – VWA Leipzig"
+        },
+        {
+          "period": "2024",
+          "text": "Data protection in public administration"
+        },
+        {
+          "period": "2025",
+          "text": "PowerPoint and Excel pivot tables – VHS Leipzig"
+        },
+        {
+          "period": "since 2026",
+          "text": "Independent professional development in data management and engagement with new methods and topics in data and organisational analysis"
+        }
+      ],
+      "zab": "A ZAB credential evaluation is available. Supplementary documents for the Ukrainian university degree are currently being requested in order to fully document the qualification obtained and, where appropriate, to apply for a supplementary evaluation."
+    },
+    "career": {
+      "heading": "Professional background",
+      "items": [
+        {
+          "period": "1996–2000",
+          "org": "Jacqueline",
+          "role": "Foreign language correspondent and accountant",
+          "text": []
+        },
+        {
+          "period": "2011–2012",
+          "org": "Obermaier Projektmanagement GmbH",
+          "role": "Team and project assistant",
+          "text": [
+            "Tasks in accounting and SAP."
+          ]
+        },
+        {
+          "period": "2014–2015",
+          "org": "BPG Beratung, Planungsgesellschaft Koordinierung",
+          "role": "Tax clerk and accountant",
+          "text": [
+            "Focus: support for international clients."
+          ]
+        },
+        {
+          "period": "2015–2016",
+          "org": "Tempton",
+          "role": "Tax clerk and accountant",
+          "text": [
+            "Various project assignments, including at KPMG and RWS.",
+            "Contribution to the preparation of international income tax returns, including US tax returns."
+          ]
+        },
+        {
+          "period": "2016–2017",
+          "org": "Rose und Brösicke GmbH",
+          "role": "Tax clerk, financial accountant and payroll accountant",
+          "text": []
+        },
+        {
+          "period": "2020–2021",
+          "org": "Opterra",
+          "role": "Chief accountant of a subsidiary and fixed asset accountant",
+          "text": [
+            "Independent responsibility for the subsidiary's accounting.",
+            "Fixed asset accounting for three sites (Karlsdorf, Wössingen and Sötzingen) under HGB and IFRS.",
+            "Contribution to the preparation of the consolidated financial statements under HGB and IFRS as part of a team.",
+            "Temporary support for liquidity management at group level."
+          ]
+        },
+        {
+          "period": "2021–2022",
+          "org": "Rechtsanwaltskanzlei Berggold, specialising in tax law",
+          "role": "Chief accountant and payroll accountant",
+          "text": [
+            "Management of accounting and payroll for around 35 clients from various industries and with various legal forms."
+          ]
+        },
+        {
+          "period": "2022–2023",
+          "org": "Flextrans GmbH",
+          "role": "Responsibility for the accounting of several branches and affiliated companies",
+          "text": [
+            "Structuring and correcting existing accounting processes.",
+            "Development and delivery of internal training on the place of supply and the VAT treatment of transport services.",
+            "Review and improvement of booking quality and internal procedures."
+          ]
+        },
+        {
+          "period": "2023–2024",
+          "org": "City of Leipzig, Real Estate Office",
+          "role": "Budget administration officer",
+          "text": [
+            "Work on the tax requirements and implications of Section 2b of the German VAT Act (Umsatzsteuergesetz), including the review and revision of relevant cases."
+          ]
+        },
+        {
+          "period": "2025–2026",
+          "org": "City of Leipzig, Sports Office",
+          "role": "Tax affairs officer",
+          "text": [
+            "Focus: processing and reviewing tax matters and receivables within the office's area of responsibility."
+          ]
+        }
+      ]
+    },
+    "engagement": {
+      "heading": "Social engagement and educational initiatives",
+      "intro": "Education, social responsibility, environmental awareness and supporting other people have long been part of my life's path.",
+      "items": [
+        {
+          "period": "2001–2002",
+          "title": "Green House – Ukraine",
+          "text": [
+            "Co-founded an initiative for environmental education and ecological awareness. Contributed to talks and educational activities."
+          ]
+        },
+        {
+          "period": "2002",
+          "title": "Award in pedagogy and psychology",
+          "text": [
+            "1st place in a Ukrainian student olympiad in pedagogy and psychology among non-state higher education institutions without a pedagogical specialisation."
+          ]
+        },
+        {
+          "period": "2012",
+          "title": "Migration Working Group – SPD",
+          "text": [
+            "Contributed to organisational activities and to drafting statutes."
+          ]
+        },
+        {
+          "period": "2022–2024",
+          "title": "Ukrainian Orthodox parish “Holy Trinity” – Leipzig e. V.",
+          "text": [
+            "Volunteer work and treasurer.",
+            "Contributed to building the association's structures, to financial and organisational tasks and to obtaining recognition of its charitable status.",
+            "Supported Ukrainian refugees through translations, accompanying them to authorities and medical facilities, providing information and coordinating offers of help."
+          ]
+        }
+      ]
+    },
+    "focus": {
+      "heading": "Professional focus",
+      "intro": "My professional focus combines several perspectives:",
+      "items": [
+        "Understanding and analysing economic and financial interrelationships.",
+        "Assessing resources, liquidity and risks.",
+        "Structuring and improving accounting and organisational processes.",
+        "Examining change processes and digitalisation from an organisational perspective.",
+        "Sharing knowledge, supporting employees and developing educational offers.",
+        "Considering sustainability, environmental education and the responsible use of resources in a broader context."
+      ],
+      "closing": "These perspectives form the basis of my analytical and conceptual work at StrukturKlar."
+    },
     "systemsHeading": "Systems",
     "systems": [
       "SAP",
@@ -450,14 +628,7 @@
       "English",
       "Ukrainian",
       "Russian"
-    ],
-    "education": {
-      "heading": "Academic education",
-      "degree": "Bachelor of Finance (bakalavr finansiv), specialisation in International Economics and Finance",
-      "school": "Interregional Academy of Personnel Management, Kyiv, Ukraine",
-      "year": "Graduated with honours, 2006",
-      "zab": "Credential evaluation by the Central Office for Foreign Education (ZAB): classified at bachelor's level."
-    }
+    ]
   },
   "development": {
     "label": "In development",
@@ -513,7 +684,9 @@
       "wirkung": "Possible impact",
       "grenzen": "Limitations",
       "weiterentwicklung": "Further development"
-    }
+    },
+    "programNote": "The thinking models are also applied in the StrukturKlar Akademie educational programme “Beruflich ankommen”.",
+    "programLink": "To the programme"
   },
   "projects": {
     "label": "Projects",
@@ -779,13 +952,107 @@
       ],
       "cta": "View Thinking workshop articles"
     },
-    "programsHeading": "Current courses and dates",
+    "programsHeading": "Programmes",
     "programs": [],
     "teaser": {
       "label": "StrukturKlar Akademie",
       "heading": "Education, knowledge transfer and development of practical competence.",
       "text": "Alongside analysis, I develop my own practice-oriented learning offers, talks and seminars under the name StrukturKlar Akademie.",
       "cta": "To the Academy"
+    }
+  },
+  "program": {
+    "label": "A programme of StrukturKlar Akademie",
+    "status": "preparation",
+    "heading": "Beruflich ankommen",
+    "subheading": "Arriving professionally – recognising international competences and developing career prospects",
+    "ideaHeading": "Core idea",
+    "idea": [
+      "International professionals bring education, professional experience and diverse competences with them. However, these skills are not always immediately visible or correctly classified on the German labour market.",
+      "The programme helps participants to recognise their existing competences, structure their professional experience and work out realistic development opportunities."
+    ],
+    "questionLabel": "Central question",
+    "question": "How can existing professional competences be recognised, transferred to the German labour market and developed in a targeted way?",
+    "contentsHeading": "Programme contents",
+    "contents": [
+      "Analysis of previous education and professional experience",
+      "Identifying transferable knowledge and skills",
+      "Classifying international educational and professional experience",
+      "Identifying possible further training and development needs",
+      "Examining realistic career opportunities",
+      "Developing individual career prospects and next steps"
+    ],
+    "processHeading": "Development process",
+    "process": [
+      {
+        "title": "Assessing the starting point",
+        "question": "Where do I stand and what do I bring with me?"
+      },
+      {
+        "title": "Recognising potential",
+        "question": "Which skills and resources can I use and develop further?"
+      },
+      {
+        "title": "Examining options",
+        "question": "Which paths are realistic under the given conditions?"
+      },
+      {
+        "title": "Determining development needs",
+        "question": "Which knowledge, evidence or qualifications are missing?"
+      },
+      {
+        "title": "Planning prospects",
+        "question": "Which steps lead to a suitable career goal?"
+      },
+      {
+        "title": "Reflecting on progress",
+        "question": "What has been achieved and what should be adjusted?"
+      }
+    ],
+    "modelsHeading": "Connection with the StrukturKlar thinking models",
+    "modelsIntro": "The programme is not a separate catalogue of exercises, but the practical application of the analytical approaches developed at StrukturKlar.",
+    "models": [
+      {
+        "title": "IST – SOLL – GAP (as-is – target – gap)",
+        "model": "ist-soll-gap",
+        "text": "Analysing the starting situation, defining a realistic goal and determining the development need."
+      },
+      {
+        "title": "Risk – Resources – Goal",
+        "model": "risiko-ressourcen-ziel",
+        "text": "Taking into account existing resources, possible obstacles and realistic development opportunities."
+      },
+      {
+        "title": "Competency-based resource allocation",
+        "model": "kompetenzorientierte-ressourcenallokation",
+        "text": "Recognising and making targeted use of existing knowledge, skills and experience."
+      },
+      {
+        "title": "Systems thinking",
+        "model": "",
+        "text": "Viewing career decisions in the context of personal circumstances, the labour market, qualification opportunities and long-term prospects."
+      },
+      {
+        "title": "Continuous development process",
+        "model": "",
+        "text": "Analyse, plan, implement, reflect and adjust."
+      }
+    ],
+    "modelsNote": "In future, the programme will use practical scenarios to show how a situation is assessed, several options are compared, consequences are considered and a better-founded decision is made. In this way, participants learn to apply a structured approach to career decisions – not just to list their skills.",
+    "modelsCta": "To the thinking models",
+    "audienceHeading": "Target group",
+    "audience": "International professionals and people with foreign vocational or university qualifications who want to use or develop their competences on the German labour market or reorient themselves professionally.",
+    "goalHeading": "Programme goal",
+    "goal": "Participants should be able to better assess their career opportunities, use their existing competences more consciously and shape a comprehensible individual development path.",
+    "closing": "Professional integration does not start from zero. It starts with what a person already brings.",
+    "notes": [
+      "The specific implementation, duration and entry requirements are determined in cooperation with the respective education provider.",
+      "The programme is an educational and analytical offer for recognising competences and developing career prospects. It does not include job placement, any promise of employment, recognition of qualifications, or legal advice or support."
+    ],
+    "cta": "Request cooperation",
+    "card": {
+      "text": "Recognising international competences and developing career prospects. A programme for international professionals, delivered in cooperation with education providers.",
+      "cta": "To the programme"
     }
   }
 }

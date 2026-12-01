@@ -111,36 +111,45 @@ const Academy = () => {
         </div>
       </Section>
 
-      <BlockSection id="topics" block={tm<Block>('academy.topics')} tone="surface" />
-      <BlockSection id="future" block={tm<Block>('academy.future')} />
+      <Section labelledBy="programs-heading" tone="surface">
+        <h2 id="programs-heading" className="h2">
+          {t('academy.programsHeading')}
+        </h2>
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
+          <article className="card relative bg-paper p-6 transition-colors hover:border-ink/30 sm:p-7">
+            <StatusBadge status={tm<Status>('program.status')} />
+            <p className="label mt-4 text-ink-muted">{t('program.label')}</p>
+            <h3 className="h3 mt-2">
+              <PageLink page="program" className="after:absolute after:inset-0 hover:text-petrol">
+                {t('program.heading')}
+              </PageLink>
+            </h3>
+            <p className="body mt-3">{t('program.card.text')}</p>
+            <span className="mt-5 inline-block text-sm font-medium text-petrol">{t('program.card.cta')} →</span>
+          </article>
+          {programs.map((p) => (
+            <article key={p.title} className="card bg-paper p-6 sm:p-7">
+              <StatusBadge status={p.status} />
+              <h3 className="h3 mt-4">{p.title}</h3>
+              {(p.date || p.format) && (
+                <p className="mt-1 text-sm text-ink-muted">{[p.date, p.format].filter(Boolean).join(' · ')}</p>
+              )}
+              <p className="body mt-3">{p.text}</p>
+            </article>
+          ))}
+        </div>
+      </Section>
 
-      {programs.length > 0 && (
-        <Section labelledBy="programs-heading" tone="surface">
-          <h2 id="programs-heading" className="h2">
-            {t('academy.programsHeading')}
-          </h2>
-          <div className="mt-10 grid gap-5 md:grid-cols-2">
-            {programs.map((p) => (
-              <article key={p.title} className="card bg-paper p-6 sm:p-7">
-                <StatusBadge status={p.status} />
-                <h3 className="h3 mt-4">{p.title}</h3>
-                {(p.date || p.format) && (
-                  <p className="mt-1 text-sm text-ink-muted">{[p.date, p.format].filter(Boolean).join(' · ')}</p>
-                )}
-                <p className="body mt-3">{p.text}</p>
-              </article>
-            ))}
-          </div>
-        </Section>
-      )}
+      <BlockSection id="topics" block={tm<Block>('academy.topics')} />
+      <BlockSection id="future" block={tm<Block>('academy.future')} tone="surface" />
 
-      <BlockSection id="teaching" block={tm<Block>('academy.teaching')} tone="surface">
+      <BlockSection id="teaching" block={tm<Block>('academy.teaching')}>
         <PageLink page="contact" className="btn-primary mt-10">
           {t('academy.teaching.cta')}
         </PageLink>
       </BlockSection>
 
-      <BlockSection id="workshop" block={tm<Block>('academy.workshop')}>
+      <BlockSection id="workshop" block={tm<Block>('academy.workshop')} tone="surface">
         <PageLink page="workshop" className="btn-secondary mt-10">
           {t('academy.workshop.cta')}
         </PageLink>

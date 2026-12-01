@@ -47,6 +47,10 @@
     "academy": {
       "title": "Akademie",
       "description": "StrukturKlar Akademie: praxisorientierte Lernangebote zu wirtschaftlichen, finanziellen, organisatorischen und analytischen Themen – Lehrangebote, Vorträge und Denkwerkstatt."
+    },
+    "program": {
+      "title": "Beruflich ankommen",
+      "description": "Beruflich ankommen – ein Programm von StrukturKlar Akademie: internationale Kompetenzen erkennen, berufliche Erfahrungen strukturieren und realistische berufliche Perspektiven entwickeln."
     }
   },
   "nav": {
@@ -66,7 +70,8 @@
     "services": "Leistungen",
     "method": "Arbeitsweise",
     "academy": "Akademie",
-    "scope": "Leistungsabgrenzung"
+    "scope": "Leistungsabgrenzung",
+    "program": "Beruflich ankommen"
   },
   "footer": {
     "tagline": "Komplexität verstehen. Strukturen erkennen. Möglichkeiten entwickeln.",
@@ -400,39 +405,212 @@
     "heading": "Von Zahlen zu Strukturen. Von Strukturen zu Entscheidungen.",
     "text": [
       "Ich bin Anastasiia Gurina – Finanz- und Controllingexpertin mit akademischem Hintergrund in internationaler Wirtschaft und Finanzen und langjähriger Berufserfahrung in Finanzwirtschaft, Rechnungswesen, Controlling und organisatorischen Steuerungsprozessen.",
-      "Meine berufliche Entwicklung begann 1996 in der Ukraine. In Deutschland bin ich seit 2003 zu Hause und habe meine berufliche Qualifikation und Erfahrung kontinuierlich weiterentwickelt.",
-      "Zu meinen beruflichen Stationen gehören Tätigkeiten in der Finanzwirtschaft und im Rechnungswesen, die Verantwortung für Haupt- und Anlagenbuchhaltungsprozesse, die Betreuung unterschiedlicher Unternehmensstrukturen sowie Aufgaben in Controlling und kommunaler Verwaltung."
-    ],
-    "tasksHeading": "In meiner bisherigen Tätigkeit habe ich unter anderem:",
-    "tasks": [
-      "finanzwirtschaftliche Prozesse und Abschlussarbeiten verantwortet und koordiniert;",
-      "umfangreiche Mandantenbestände mit unterschiedlichen Anforderungen betreut;",
-      "Monatsabschlüsse, Auswertungen und Managementberichte erstellt;",
-      "finanzielle und organisatorische Zusammenhänge analysiert;",
-      "mit Controlling, Geschäftsführung, Verwaltung und externen Fachstellen zusammengearbeitet;",
-      "Mitarbeitende fachlich koordiniert und Arbeitsprozesse strukturiert;",
-      "Konzepte und Entscheidungsgrundlagen für wirtschaftliche und organisatorische Fragestellungen entwickelt."
+      "Meine berufliche Entwicklung begann 1996 in der Ukraine. In Deutschland bin ich seit 2003 zu Hause und habe meine berufliche Qualifikation und Erfahrung kontinuierlich weiterentwickelt."
     ],
     "keyPhrase": "Besonders prägend war für mich die Verbindung von finanzwirtschaftlicher Analyse und organisatorischem Denken: Zahlen stehen nie isoliert. Sie spiegeln Prozesse, Entscheidungen, Ressourcen und deren Zusammenwirken wider.",
     "photoAlt": "Porträt von Anastasiia Gurina",
-    "backgroundHeading": "Akademischer und beruflicher Hintergrund",
-    "background": [
-      {
-        "title": "Steuerfachangestellte",
-        "text": "Berufliche Qualifikation im deutschen Steuerfachbereich, 2015."
-      },
-      {
-        "title": "Berufliche Erfahrung",
-        "text": "Langjährige Tätigkeit in Finanzwirtschaft, Rechnungswesen, Controlling und Verwaltung, darunter Aufgaben in Konzernstrukturen und kommunalen Organisationen."
-      }
-    ],
-    "growthHeading": "Kontinuierliche Weiterentwicklung",
-    "growth": [
-      "Wirtschaftliche Zusammenhänge verändern sich. Auch analytische Methoden und digitale Möglichkeiten entwickeln sich ständig weiter.",
-      "Deshalb erweitere ich meine Kenntnisse kontinuierlich, insbesondere in den Bereichen Datenmanagement, datenbasierte Prozessanalyse, Reporting und digitale Auswertungsmethoden.",
-      "Weitere Themen wie SQL, Datenqualität und Business-Intelligence-Anwendungen befinden sich in meiner fachlichen Weiterentwicklung."
-    ],
-    "claim": "Mein Anspruch: Wirtschaftliche Erfahrung mit analytischem Denken und neuen methodischen Möglichkeiten verbinden.",
+    "qualifications": {
+      "heading": "Ausbildung und Qualifikationen",
+      "items": [
+        {
+          "period": "1995–1996",
+          "text": "Berufsausbildung zur Sekretärin-Referentin"
+        },
+        {
+          "period": "2006",
+          "text": "Studium der Internationalen Wirtschaft und Finanzen, Interregionale Akademie für Personalmanagement (MAUP), Kyjiw, Ukraine – Abschluss 2006, mit Auszeichnung"
+        },
+        {
+          "period": "2008",
+          "text": "Deutsch – Sprachkurse bis zum Niveau B1"
+        },
+        {
+          "period": "2009",
+          "text": "Deutsch – Sprachkurs Niveau B2"
+        },
+        {
+          "period": "2010–2011",
+          "text": "Fremdsprachenkorrespondenz – Weiterbildung"
+        },
+        {
+          "period": "2012–2013",
+          "text": "Englisch für den Beruf, Berlitz – Niveau B2"
+        },
+        {
+          "period": "2013–2015",
+          "text": "Ausbildung zur Steuerfachangestellten"
+        },
+        {
+          "period": "2019",
+          "text": "SAP User Certification – Foundation Level"
+        },
+        {
+          "period": "2019",
+          "text": "Modulare Weiterbildungen in Rechnungswesen, Controlling, DATEV und SAP"
+        },
+        {
+          "period": "2019–2020",
+          "text": "Weiterbildung Geprüfte/r Bilanzbuchhalter/in"
+        },
+        {
+          "period": "2021–2022",
+          "text": "Fachliche Vorbereitung auf die Steuerberaterprüfung"
+        },
+        {
+          "period": "2024",
+          "text": "Weiterbildungen in Digitalisierung und Veränderungsprozessen – VWA Leipzig"
+        },
+        {
+          "period": "2024",
+          "text": "Datenschutz in der öffentlichen Verwaltung"
+        },
+        {
+          "period": "2025",
+          "text": "PowerPoint und Excel-Pivot-Tabellen – VHS Leipzig"
+        },
+        {
+          "period": "seit 2026",
+          "text": "Eigenständige fachliche Weiterbildung im Bereich Datenmanagement sowie Beschäftigung mit neuen Methoden und Themen der Daten- und Organisationsanalyse"
+        }
+      ],
+      "zab": "Eine ZAB-Zeugnisbewertung liegt vor. Ergänzende Unterlagen zum ukrainischen Hochschulabschluss werden derzeit angefordert, um die erworbene Abschlussqualifikation vollständig zu dokumentieren und gegebenenfalls eine ergänzende Bewertung zu beantragen."
+    },
+    "career": {
+      "heading": "Beruflicher Hintergrund",
+      "items": [
+        {
+          "period": "1996–2000",
+          "org": "Jacqueline",
+          "role": "Fremdsprachenkorrespondentin und Buchhalterin",
+          "text": []
+        },
+        {
+          "period": "2011–2012",
+          "org": "Obermaier Projektmanagement GmbH",
+          "role": "Team- und Projektassistentin",
+          "text": [
+            "Aufgaben in der Buchhaltung und SAP."
+          ]
+        },
+        {
+          "period": "2014–2015",
+          "org": "BPG Beratung, Planungsgesellschaft Koordinierung",
+          "role": "Steuerfachangestellte und Buchhalterin",
+          "text": [
+            "Schwerpunkt: Betreuung internationaler Mandanten."
+          ]
+        },
+        {
+          "period": "2015–2016",
+          "org": "Tempton",
+          "role": "Steuerfachangestellte und Buchhalterin",
+          "text": [
+            "Verschiedene Projekteinsätze, unter anderem bei KPMG und RWS.",
+            "Mitwirkung an der Vorbereitung internationaler Einkommensteuererklärungen, einschließlich US-amerikanischer Steuererklärungen."
+          ]
+        },
+        {
+          "period": "2016–2017",
+          "org": "Rose und Brösicke GmbH",
+          "role": "Steuerfachangestellte, Finanzbuchhalterin und Lohnbuchhalterin",
+          "text": []
+        },
+        {
+          "period": "2020–2021",
+          "org": "Opterra",
+          "role": "Hauptbuchhalterin einer Tochtergesellschaft und Anlagenbuchhalterin",
+          "text": [
+            "Eigenständige Verantwortung für das Rechnungswesen der Tochtergesellschaft.",
+            "Anlagenbuchhaltung für drei Standorte (Karlsdorf, Wössingen und Sötzingen) nach HGB und IFRS.",
+            "Mitwirkung an der Konzernabschlusserstellung nach HGB und IFRS im Team.",
+            "Zeitweise Unterstützung des Liquiditätsmanagements auf Konzernebene."
+          ]
+        },
+        {
+          "period": "2021–2022",
+          "org": "Rechtsanwaltskanzlei Berggold, Schwerpunkt Steuerrecht",
+          "role": "Hauptbuchhalterin und Lohnbuchhalterin",
+          "text": [
+            "Betreuung des Rechnungswesens und der Lohnbuchhaltung für rund 35 Mandanten unterschiedlicher Branchen und Rechtsformen."
+          ]
+        },
+        {
+          "period": "2022–2023",
+          "org": "Flextrans GmbH",
+          "role": "Verantwortung für das Rechnungswesen mehrerer Niederlassungen und verbundener Gesellschaften",
+          "text": [
+            "Strukturierung und Korrektur bestehender Buchhaltungsprozesse.",
+            "Entwicklung und Durchführung interner Schulungen zu Leistungsort und umsatzsteuerlicher Behandlung von Transportleistungen.",
+            "Überprüfung und Verbesserung der Buchungsqualität und interner Abläufe."
+          ]
+        },
+        {
+          "period": "2023–2024",
+          "org": "Stadt Leipzig, Liegenschaftsamt",
+          "role": "Sachbearbeiterin Haushaltsverwaltung",
+          "text": [
+            "Beschäftigung mit den steuerlichen Anforderungen und den Auswirkungen des § 2b Umsatzsteuergesetz, einschließlich der Prüfung und Überarbeitung entsprechender Sachverhalte."
+          ]
+        },
+        {
+          "period": "2025–2026",
+          "org": "Stadt Leipzig, Amt für Sport",
+          "role": "Sachbearbeiterin für Steuerangelegenheiten",
+          "text": [
+            "Schwerpunkt: Bearbeitung und Prüfung steuerlicher Sachverhalte und Forderungen im Zuständigkeitsbereich des Amtes."
+          ]
+        }
+      ]
+    },
+    "engagement": {
+      "heading": "Gesellschaftliches Engagement und Bildungsinitiativen",
+      "intro": "Bildung, gesellschaftliche Verantwortung, Umweltbewusstsein und die Unterstützung anderer Menschen gehören schon lange zu meinem Lebensweg.",
+      "items": [
+        {
+          "period": "2001–2002",
+          "title": "Grünes Haus – Ukraine",
+          "text": [
+            "Mitgründung einer Initiative für Umweltbildung und ökologische Aufklärung. Mitwirkung an Vorträgen und Bildungsaktivitäten."
+          ]
+        },
+        {
+          "period": "2002",
+          "title": "Auszeichnung im Bereich Pädagogik und Psychologie",
+          "text": [
+            "1. Platz bei einer ukrainischen Studentenolympiade im Bereich Pädagogik und Psychologie unter den nichtstaatlichen Hochschulen ohne pädagogische Spezialisierung."
+          ]
+        },
+        {
+          "period": "2012",
+          "title": "Arbeitskreis Migration – SPD",
+          "text": [
+            "Mitwirkung an organisatorischen Aktivitäten und an der Entwicklung einer Satzung."
+          ]
+        },
+        {
+          "period": "2022–2024",
+          "title": "Ukrainische orthodoxe Kirchengemeinde „Heilige Dreifaltigkeit“ – Leipzig e. V.",
+          "text": [
+            "Ehrenamtliche Tätigkeit und Schatzmeisterin.",
+            "Mitwirkung am Aufbau der Vereinsstrukturen, an finanziellen und organisatorischen Aufgaben sowie an der Anerkennung der Gemeinnützigkeit.",
+            "Unterstützung ukrainischer Geflüchteter durch Übersetzungen, Begleitung zu Behörden und medizinischen Einrichtungen, Informationsvermittlung und Koordination von Hilfsangeboten."
+          ]
+        }
+      ]
+    },
+    "focus": {
+      "heading": "Fachliche Ausrichtung",
+      "intro": "Meine fachliche Ausrichtung verbindet mehrere Perspektiven:",
+      "items": [
+        "Wirtschaftliche und finanzielle Zusammenhänge verstehen und analysieren.",
+        "Ressourcen, Liquidität und Risiken beurteilen.",
+        "Rechnungswesen und organisatorische Prozesse strukturieren und verbessern.",
+        "Veränderungsprozesse und Digitalisierung aus organisatorischer Sicht betrachten.",
+        "Wissen vermitteln, Mitarbeitende unterstützen und Bildungsangebote entwickeln.",
+        "Nachhaltigkeit, Umweltbildung und einen verantwortungsvollen Umgang mit Ressourcen in größeren Zusammenhängen betrachten."
+      ],
+      "closing": "Diese Perspektiven bilden die Grundlage meiner analytischen und konzeptionellen Arbeit bei StrukturKlar."
+    },
     "systemsHeading": "Systeme",
     "systems": [
       "SAP",
@@ -450,14 +628,7 @@
       "Englisch",
       "Ukrainisch",
       "Russisch"
-    ],
-    "education": {
-      "heading": "Akademische Ausbildung",
-      "degree": "Bachelor für Finanzwesen (bakalavr finansiv), Fachrichtung Internationale Wirtschaft und Finanzen",
-      "school": "Interregionale Akademie für Personalmanagement, Kyjiw, Ukraine",
-      "year": "Abschluss mit Auszeichnung, 2006",
-      "zab": "Zeugnisbewertung durch die Zentralstelle für ausländisches Bildungswesen (ZAB): Einordnung auf Bachelor-Ebene."
-    }
+    ]
   },
   "development": {
     "label": "In Entwicklung",
@@ -513,7 +684,9 @@
       "wirkung": "Mögliche Wirkung",
       "grenzen": "Grenzen",
       "weiterentwicklung": "Weiterentwicklung"
-    }
+    },
+    "programNote": "Die Denkmodelle werden auch im Bildungsprogramm „Beruflich ankommen“ der StrukturKlar Akademie angewendet.",
+    "programLink": "Zum Programm"
   },
   "projects": {
     "label": "Projekte",
@@ -779,13 +952,107 @@
       ],
       "cta": "Beiträge der Denkwerkstatt ansehen"
     },
-    "programsHeading": "Aktuelle Lehrangebote und Termine",
+    "programsHeading": "Programme",
     "programs": [],
     "teaser": {
       "label": "StrukturKlar Akademie",
       "heading": "Bildung, Wissensvermittlung und Entwicklung von Handlungskompetenz.",
       "text": "Neben der Analyse entwickle ich unter dem Namen StrukturKlar Akademie eigene praxisorientierte Lernangebote, Vorträge und Seminare.",
       "cta": "Zur Akademie"
+    }
+  },
+  "program": {
+    "label": "Ein Programm von StrukturKlar Akademie",
+    "status": "preparation",
+    "heading": "Beruflich ankommen",
+    "subheading": "Internationale Kompetenzen erkennen und berufliche Perspektiven entwickeln",
+    "ideaHeading": "Grundidee",
+    "idea": [
+      "Internationale Fachkräfte bringen Bildung, Berufserfahrung und vielfältige Kompetenzen mit. Diese Fähigkeiten sind auf dem deutschen Arbeitsmarkt jedoch nicht immer unmittelbar sichtbar oder richtig einzuordnen.",
+      "Das Programm unterstützt Teilnehmende dabei, ihre vorhandenen Kompetenzen zu erkennen, berufliche Erfahrungen zu strukturieren und realistische Entwicklungsmöglichkeiten zu erarbeiten."
+    ],
+    "questionLabel": "Zentrale Fragestellung",
+    "question": "Wie lassen sich vorhandene berufliche Kompetenzen erkennen, auf den deutschen Arbeitsmarkt übertragen und gezielt weiterentwickeln?",
+    "contentsHeading": "Inhalte des Programms",
+    "contents": [
+      "Analyse der bisherigen Ausbildung und Berufserfahrung",
+      "Erkennen übertragbarer Kenntnisse und Fähigkeiten",
+      "Einordnung internationaler Bildungs- und Berufserfahrungen",
+      "Identifikation möglicher Weiterbildungs- und Entwicklungsbedarfe",
+      "Prüfung realistischer beruflicher Einsatzmöglichkeiten",
+      "Entwicklung individueller beruflicher Perspektiven und nächster Schritte"
+    ],
+    "processHeading": "Entwicklungsprozess",
+    "process": [
+      {
+        "title": "Standortbestimmung",
+        "question": "Wo stehe ich und was bringe ich mit?"
+      },
+      {
+        "title": "Potenzial erkennen",
+        "question": "Welche Fähigkeiten und Ressourcen kann ich nutzen und weiterentwickeln?"
+      },
+      {
+        "title": "Möglichkeiten prüfen",
+        "question": "Welche Wege sind unter den gegebenen Bedingungen realistisch?"
+      },
+      {
+        "title": "Entwicklungsbedarf bestimmen",
+        "question": "Welche Kenntnisse, Nachweise oder Qualifikationen fehlen?"
+      },
+      {
+        "title": "Perspektiven planen",
+        "question": "Welche Schritte führen zu einem passenden beruflichen Ziel?"
+      },
+      {
+        "title": "Fortschritt reflektieren",
+        "question": "Was wurde erreicht und was sollte angepasst werden?"
+      }
+    ],
+    "modelsHeading": "Verbindung mit den Denkmodellen von StrukturKlar",
+    "modelsIntro": "Das Programm ist kein separater Übungskatalog, sondern die praktische Anwendung der bei StrukturKlar entwickelten analytischen Ansätze.",
+    "models": [
+      {
+        "title": "IST – SOLL – GAP",
+        "model": "ist-soll-gap",
+        "text": "Analyse der Ausgangssituation, Definition eines realistischen Ziels und Ermittlung des Entwicklungsbedarfs."
+      },
+      {
+        "title": "Risiko – Ressourcen – Ziel",
+        "model": "risiko-ressourcen-ziel",
+        "text": "Berücksichtigung vorhandener Ressourcen, möglicher Hindernisse und realistischer Entwicklungsmöglichkeiten."
+      },
+      {
+        "title": "Kompetenzorientierte Ressourcenallokation",
+        "model": "kompetenzorientierte-ressourcenallokation",
+        "text": "Erkennen und gezielter Einsatz vorhandener Kenntnisse, Fähigkeiten und Erfahrungen."
+      },
+      {
+        "title": "Systemisches Denken",
+        "model": "",
+        "text": "Betrachtung beruflicher Entscheidungen im Zusammenhang mit persönlichen Voraussetzungen, Arbeitsmarkt, Qualifizierungsmöglichkeiten und langfristiger Perspektive."
+      },
+      {
+        "title": "Kontinuierlicher Entwicklungsprozess",
+        "model": "",
+        "text": "Analysieren, planen, umsetzen, reflektieren und anpassen."
+      }
+    ],
+    "modelsNote": "Perspektivisch wird das Programm anhand praktischer Szenarien zeigen, wie eine Situation eingeschätzt, mehrere Möglichkeiten verglichen, Folgen betrachtet und eine fundiertere Entscheidung getroffen wird. So lernen Teilnehmende, einen strukturierten Ansatz für berufliche Entscheidungen anzuwenden – nicht nur ihre Fähigkeiten aufzuzählen.",
+    "modelsCta": "Zu den Denkmodellen",
+    "audienceHeading": "Zielgruppe",
+    "audience": "Internationale Fachkräfte und Menschen mit ausländischen Berufs- oder Hochschulabschlüssen, die ihre Kompetenzen auf dem deutschen Arbeitsmarkt einsetzen, weiterentwickeln oder beruflich neu ausrichten möchten.",
+    "goalHeading": "Ziel des Programms",
+    "goal": "Die Teilnehmenden sollen ihre beruflichen Möglichkeiten besser einschätzen, vorhandene Kompetenzen bewusster einsetzen und einen nachvollziehbaren individuellen Entwicklungsweg gestalten können.",
+    "closing": "Berufliche Integration beginnt nicht bei null. Sie beginnt mit dem, was ein Mensch bereits mitbringt.",
+    "notes": [
+      "Die konkrete Durchführung, der zeitliche Umfang und die Zugangsvoraussetzungen werden in Zusammenarbeit mit dem jeweiligen Bildungsträger festgelegt.",
+      "Das Programm ist ein Bildungs- und Analyseangebot zur Erkennung von Kompetenzen und zur Entwicklung beruflicher Perspektiven. Es beinhaltet keine Arbeitsvermittlung, keine Zusage einer Beschäftigung, keine Anerkennung von Abschlüssen und keine rechtliche Beratung oder Begleitung."
+    ],
+    "cta": "Zusammenarbeit anfragen",
+    "card": {
+      "text": "Internationale Kompetenzen erkennen und berufliche Perspektiven entwickeln. Ein Programm für internationale Fachkräfte, umgesetzt in Zusammenarbeit mit Bildungsträgern.",
+      "cta": "Zum Programm"
     }
   }
 }
